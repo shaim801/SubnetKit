@@ -11,7 +11,7 @@
 
 ---
 
-![SubnetKit home page](screenshots/home.png)
+<img width="1440" height="900" alt="home" src="https://github.com/user-attachments/assets/e22d6b42-988c-4db9-b42f-eb1445c93ee5" />
 
 ## About
 
@@ -55,16 +55,8 @@ All 32-bit arithmetic uses plain `Number` maths, so addresses above `2^31` are n
 6. Open **VLSM planner**, add a name and host count per subnet, then press **Plan allocation**.
 7. Open **Summariser**, paste your networks one per line, then press **Summarise**.
 
-![SubnetKit calculator](screenshots/calculator.png)
+<img width="1440" height="900" alt="calculator" src="https://github.com/user-attachments/assets/6809f9b3-49b4-4ab1-8a0b-40af91e9573d" />
 
-## Run it locally
-
-```bash
-git clone https://github.com/shaim801/subnetkit.git
-cd subnetkit
-```
-
-Then open `index.html` in your browser. There is no build step.
 
 ## Tech
 

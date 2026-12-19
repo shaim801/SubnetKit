@@ -1,15 +1,17 @@
+<div align="center">
+
 # SubnetKit
 
 **IPv4 subnetting, made visible. Calculate, split, plan and summarise, all in your browser.**
 
-[**Live demo →**](https://shaim801.github.io/subnetkit/)
+[**Live demo →**](https://shaim801.github.io/SubnetKit/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![Vanilla JS](https://img.shields.io/badge/Vanilla_JS-F7DF1E?logo=javascript&logoColor=black)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 
----
+</div>
 
 <img width="1440" height="900" alt="home" src="https://github.com/user-attachments/assets/e22d6b42-988c-4db9-b42f-eb1445c93ee5" />
 
